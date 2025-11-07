@@ -1,0 +1,21 @@
+.container {
+  width: 70%;
+  margin: 40px auto;
+  font-family: Arial, sans-serif;
+}
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+.article {
+  border-bottom: 1px solid #e6e6e6;
+  padding: 12px 0;
+}
+mark {
+  background: yellow;
+  font-weight: 600;
+}

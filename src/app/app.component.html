@@ -1,0 +1,14 @@
+<div class="container">
+  <h1>Search</h1>
+  <input
+    type="text"
+    placeholder="Type a keyword..."
+    [(ngModel)]="searchTerm"
+  />
+  <p>{{ filteredArticles.length }} posts were found.</p>
+  <div *ngFor="let a of filteredArticles" class="article">
+    <h3 [innerHTML]="highlight(a.title)"></h3>
+    <small>{{ a.date }}</small>
+    <p [innerHTML]="highlight(a.content)"></p>
+  </div>
+</div>
